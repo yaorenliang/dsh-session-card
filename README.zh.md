@@ -76,7 +76,7 @@ dsh plugin --profile <你的 profile> add ./dsh-session-card.tgz
 
 **装完要重启 DSH 实例**：profile 的插件表在启动时读取，Loader 没有文件监视，热加载只会重建客户端 bundle，不会把新插件挂进 Host。
 
-要求 DSH `>=0.2.2-rc.1 <0.3.0`、Node `>=20`。
+要求 DSH `^0.3.0-rc.2 || ^0.4.0-rc.1`、Node `>=20`。
 
 ## 开发
 

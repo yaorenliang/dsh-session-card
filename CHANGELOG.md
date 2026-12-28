@@ -2,6 +2,12 @@
 
 English | [中文](./CHANGELOG.zh.md)
 
+## 0.1.9 — 2026-12-28
+
+The `engines.dsh` range now covers the current 0.3.0-rc.2 and 0.4.0-rc.1 lines:
+`^0.3.0-rc.2 || ^0.4.0-rc.1`. The previous range stopped before 0.3.0, so DSH
+refused the plugin on current releases. Runtime behaviour is unchanged.
+
 ## 0.1.8 — 2026-11-25
 
 New switch: **pin new sessions**, the fifth one under Settings → General, **off by default**.

@@ -80,7 +80,7 @@ dsh plugin --profile <your profile> add ./dsh-session-card.tgz
 
 ## Requirements
 
-- DeepSeek Harness `>=0.2.2-rc.1 <0.3.0`, Node `>=20`.
+- DeepSeek Harness `^0.3.0-rc.2 || ^0.4.0-rc.1`, Node `>=20`.
 
 ## Development
 

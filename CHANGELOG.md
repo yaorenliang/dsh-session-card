@@ -2,11 +2,15 @@
 
 English | [中文](./CHANGELOG.zh.md)
 
-## 0.1.9 — 2026-12-28
+## 0.1.10 — 2026-12-28
 
 The `engines.dsh` range now covers the current 0.3.0-rc.2 and 0.4.0-rc.1 lines:
-`^0.3.0-rc.2 || ^0.4.0-rc.1`. The previous range stopped before 0.3.0, so DSH
-refused the plugin on current releases. Runtime behaviour is unchanged.
+`^0.3.0-rc.2 || ^0.4.0-rc.1`. Stored-session prompts now read the
+`turnOutline` projection through `getProjectionsFromCache`, the same registry
+that answers live sessions; the removed `cachedSnapshot` call and its silent
+fallback are gone, so a closed session's last question is visible again. The
+host half now typechecks against DSH's real service types instead of local
+shims.
 
 ## 0.1.8 — 2026-11-25
 
